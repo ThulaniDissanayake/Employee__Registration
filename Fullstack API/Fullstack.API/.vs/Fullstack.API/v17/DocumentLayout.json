@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Employee\\Fullstack API\\Fullstack.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A29BB78F-7DD3-48F6-8D39-211A2261A0CC}|Fullstack.API\\Fullstack.API.csproj|d:\\employee\\fullstack api\\fullstack.api\\fullstack.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29BB78F-7DD3-48F6-8D39-211A2261A0CC}|Fullstack.API\\Fullstack.API.csproj|solutionrelative:fullstack.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A29BB78F-7DD3-48F6-8D39-211A2261A0CC}|Fullstack.API\\Fullstack.API.csproj|d:\\employee\\fullstack api\\fullstack.api\\fullstack.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A29BB78F-7DD3-48F6-8D39-211A2261A0CC}|Fullstack.API\\Fullstack.API.csproj|solutionrelative:fullstack.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\Employee\\Fullstack API\\Fullstack.API\\Fullstack.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Fullstack.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\Employee\\Fullstack API\\Fullstack.API\\Fullstack.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Fullstack.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAwwGMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:41:09.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Employee\\Fullstack API\\Fullstack.API\\Fullstack.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Fullstack.API\\appsettings.json",
+              "ToolTip": "D:\\Employee\\Fullstack API\\Fullstack.API\\Fullstack.API\\appsettings.json",
+              "RelativeToolTip": "Fullstack.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-13T09:37:02.838Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
